@@ -27,8 +27,8 @@
 ---
 
 ## 📸 Подтверждающие материалы (Чек-лист для проверки)
-* [https://github.com/user-attachments/assets/e064c36c-bdcd-4056-ae4f-2d5bcb904cfe] Скриншот тегов в GitLab (v0.0, v0.1).
-* [https://github.com/user-attachments/assets/76de4125-922a-478c-a3d8-b20341a56d54] Скриншот ветки `fix` на GitHub.
-* [https://github.com/user-attachments/assets/8568c4dd-a7ca-427a-a7de-f86f109ffe58] Скриншот `README.md` в ветке `fix`.
-* [https://github.com/user-attachments/assets/c751e89f-b851-45be-a568-5b77ea54a9c9] Скриншот графа истории.
+* ![](https://github.com/user-attachments/assets/e064c36c-bdcd-4056-ae4f-2d5bcb904cfe) Скриншот тегов в GitLab (v0.0, v0.1).
+* ![](https://github.com/user-attachments/assets/76de4125-922a-478c-a3d8-b20341a56d54) Скриншот ветки `fix` на GitHub.
+* ![](https://github.com/user-attachments/assets/8568c4dd-a7ca-427a-a7de-f86f109ffe58) Скриншот `README.md` в ветке `fix`.
+* ![](https://github.com/user-attachments/assets/c751e89f-b851-45be-a568-5b77ea54a9c9) Скриншот графа истории.
 
