@@ -2,7 +2,7 @@
 
 **Студент:** Михаил Кочнев
 **Репозитории проекта:**
-* **GitHub:** (https://github.com/michaelkoch51/devops-netology)
+* **GitHub:** https://github.com/michaelkoch51/devops-netology
 * **GitLab:** (https://gitlab.com/Mikoch51/devops-netology/-/tree/main)
 
 ---
